@@ -19,12 +19,26 @@ const kGradient = LinearGradient(
 // Demo songs: SoundHelix example tracks (free test music).
 // Artist names are fictional placeholders. Replace with real,
 // licensed music from approved artists later.
+
 class Song {
   final String id, title, artist, genre, url;
   final Color c1, c2;
   final int plays;
-  const Song(this.id, this.title, this.artist, this.genre, this.url, this.c1,
-      this.c2, this.plays);
+  final String? image;
+  final String? license;
+
+  const Song(
+    this.id,
+    this.title,
+    this.artist,
+    this.genre,
+    this.url,
+    this.c1,
+    this.c2,
+    this.plays, {
+    this.image,
+    this.license,
+  });
 }
 
 String _u(int n) => 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-$n.mp3';
